@@ -1,0 +1,28 @@
+# Build output
+target/
+out/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Database lokal & file OS
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+
+# Local dependencies
+lib/
+test-lib/
+test-out/
